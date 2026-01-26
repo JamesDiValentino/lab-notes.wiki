@@ -1,0 +1,1 @@
+did instructions on KC7 and did lots of screenshots, and submitted google docks to canvas
