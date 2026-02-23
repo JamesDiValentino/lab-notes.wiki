@@ -1,0 +1,2 @@
+In this lab I used packet tracer to send pings via PDU to different devices on different routers with the previous work showing how much proper planning is needed before you set up any configurations. the hardest thing for me was translating the VLSM chart to router interface configs. one lesson im carrying forward is design starting largest subnet working your way down to smallest subnet to keep it organized and prevent address overlap.
+overall this lab helped me move from calculating subnets to implementing them in a functional network.
