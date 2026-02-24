@@ -1,0 +1,1 @@
+in lab 7-1 we were introduced to trace route (tracert) and pinged the school's backbone ip and learned what TTL is (time to live) which is how many hops a ping has to take before it hits the desired ip address/router and to see the exact value you have to capture the ping on wireshark and be quick about it.
