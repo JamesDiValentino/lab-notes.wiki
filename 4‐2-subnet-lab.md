@@ -1,0 +1,1 @@
+I discovered that it is really easy to get networks working but just as easy to break if you miss even one small number and if you make that mistake PDUs will fail
