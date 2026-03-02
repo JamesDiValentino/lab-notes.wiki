@@ -1,0 +1,1 @@
+used sudo ip -s -s neigh flush all to flush the stored ARP/MAC addresses of the linux vm then pinged friends and other sites to look at their MAC addresses and the ARP requests themselves. to delete ARP cache on windows you must run this command:netsh interface ip delete arpcache
