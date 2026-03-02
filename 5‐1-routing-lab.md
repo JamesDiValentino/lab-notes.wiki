@@ -1,0 +1,1 @@
+I learned how the importance of devices sharing the same default gateway as the router, if you don't share the same default gateway, the device doesn't talk to the other devices on the network.
