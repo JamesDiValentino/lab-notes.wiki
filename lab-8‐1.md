@@ -1,0 +1,1 @@
+in this lab we connected routers to different networks to give the devices on the networks access to devices on other networks through the ip route command where you put the device's ip then you put the subnetmask and the desired network ip you want to connect to
