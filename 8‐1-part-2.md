@@ -1,0 +1,1 @@
+Static routing on an edge router is the process of manually configuring routes to tell the router how to reach remote networks through specific hops to get the the desired router
