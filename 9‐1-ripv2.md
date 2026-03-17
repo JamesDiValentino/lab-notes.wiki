@@ -1,0 +1,1 @@
+in lab 9-1 we learned a faster method of connecting routers across different networks through router rip command where you type "network [ip of other router here] and doing that as many times you have to for the amount of hops packets take to get to the destination ip/router.
